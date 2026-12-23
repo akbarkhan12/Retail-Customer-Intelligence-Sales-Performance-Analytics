@@ -1,4 +1,4 @@
-# Customer Purchase Intelligence & Revenue Analytics
+# Customer Shopping Behavior Analysis
 
 An end-to-end data analytics project exploring retail customer shopping behavior using **Python, PostgreSQL, and Power BI**. The project follows a practical analytics workflow: data inspection and cleaning, feature engineering, SQL-based business analysis, and interactive dashboard reporting.
 
